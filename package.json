@@ -10,5 +10,8 @@
     "client:test": "npm --prefix client test",
     "server:test": "npm --prefix server test",
     "test": "npm run server:test && npm run client:test"
+  },
+  "dependencies": {
+    "mongoose": "^8.24.15"
   }
 }

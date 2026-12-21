@@ -10,11 +10,12 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@vitejs/plugin-react": "latest",
-    "vite": "latest",
+    "@vitejs/plugin-react": "^4.3.4",
+    "inspectiq": "file:..",
     "react": "latest",
     "react-dom": "latest",
-    "react-router-dom": "^7.2.0"
+    "react-router-dom": "^7.2.0",
+    "vite": "^6.4.6"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^6.6.3",
