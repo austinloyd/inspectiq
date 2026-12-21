@@ -16,4 +16,7 @@ Follow [SETUP.md](SETUP.md) to configure MongoDB, install dependencies, and star
 
 The server uses `PORT`, `NODE_ENV`, `MONGODB_URI`, `JWT_SECRET`, and `CLIENT_URL`. The client uses `VITE_API_URL` from `client/.env`. Never commit real credentials.
 
+
+runs on http://localhost:5173/
+
 See [WORKFLOWS.md](WORKFLOWS.md) for inspection procedures and role permissions, [API.md](API.md) for endpoints, [CODE0_AI_USAGE.md](CODE0_AI_USAGE.md) for the AI-assisted development record, and [DELIVERY_CHECKLIST.md](DELIVERY_CHECKLIST.md) for validation status.
